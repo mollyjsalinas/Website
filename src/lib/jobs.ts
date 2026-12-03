@@ -29,6 +29,19 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Physical Therapist (PT/DPT) — Outpatient Orthopedics",
+    slug: "physical-therapist-outpatient-orthopedic-surgery-medford-or",
+    profession: "pt",
+    settingLabel: "Outpatient orthopedic surgical practice",
+    city: "Medford",
+    state: "OR",
+    employmentType: ["FULL_TIME", "PART_TIME"],
+    datePosted: "2026-12-03",
+    salary: { min: 95000, max: 105000, unit: "YEAR" },
+    description:
+      "APT Recruiting is seeking a Physical Therapist (PT/DPT) for a growing outpatient orthopedic rehabilitation department within an established orthopedic surgical practice in Medford, Oregon. This opportunity offers a $95,000–$105,000 starting salary based on experience, a $5,000 sign-on bonus, and the chance to work closely with four orthopedic surgeons. New graduates and experienced physical therapists are encouraged to apply.\n\nProvide individualized, one-on-one physical therapy with 45-minute appointments for patients recovering from orthopedic surgery, total joint replacement, sports injuries, and a broad range of musculoskeletal conditions. You will evaluate patients, develop treatment plans, guide postoperative rehabilitation, educate patients on home exercise and injury prevention, and collaborate with surgeons and physical therapist assistants. Clinicians have autonomy while using rehabilitation protocols developed by the surgical and physical therapy teams.\n\nFull-time is preferred, with four 10-hour shifts per week; a three-day workweek may be considered for the right candidate. The preferred schedule is Tuesday through Friday, with flexibility; clinic hours are 7:00 a.m.–5:30 p.m. and include a 45-minute lunch. Expect approximately 13 patients per 10-hour day. Dedicated staff manage scheduling, and salaried compensation remains consistent when patients cancel or do not attend.\n\nBenefits include an annual performance bonus opportunity of up to 5%, 3–4 weeks of PTO plus separate sick time and paid holidays, a 401(k) with up to a 4% employer match, $1,500 annually for continuing education, and professional license renewal reimbursement. The employer contributes $420 monthly toward health insurance premiums; medical plan options include vision coverage, with dental and dependent coverage available. PTO is negotiable based on experience.\n\nThe rehabilitation facility features VALD DynaMo strength and range-of-motion assessment, SmartCuffs blood flow restriction equipment, Game Ready cold and compression therapy, a leg press, strength-training equipment, and other rehabilitation tools. Clinicians receive a laptop and use Athena EMR. Onboarding includes opportunities to observe orthopedic surgery, shadow surgeons in clinic, learn postoperative protocols, and receive guidance from experienced rehabilitation professionals.\n\nCandidates need a master's or doctoral degree in physical therapy from an accredited program, an active Oregon PT license or eligibility, an interest in outpatient orthopedics and postoperative rehabilitation, and strong communication and teamwork skills. Medford, in Southern Oregon's Rogue Valley, offers access to hiking, biking, skiing, rivers, lakes, and other outdoor recreation. Apply through APT Recruiting to learn more; all inquiries are confidential.",
+  },
+  {
     title: "Audiologist (Au.D.) — Outpatient ENT Clinic",
     slug: "audiologist-aud-outpatient-ent-columbus-ne",
     profession: "aud",
