@@ -29,6 +29,18 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Audiologist (Au.D.) — Outpatient ENT Clinic",
+    slug: "audiologist-aud-outpatient-ent-columbus-ne",
+    profession: "aud",
+    settingLabel: "Hospital-based outpatient ENT clinic",
+    city: "Columbus",
+    state: "NE",
+    employmentType: ["FULL_TIME", "PART_TIME"],
+    datePosted: "2026-12-03",
+    description:
+      "Build a rewarding medical audiology career in Columbus, Nebraska, with a starting salary of $120,000 or more, a $5,000 sign-on bonus, and up to $5,000 in relocation assistance. APT Recruiting is seeking an Audiologist (Au.D.) for an established, hospital-based outpatient ENT clinic. Full-time and part-time opportunities are available, and both new graduates and experienced audiologists are encouraged to apply.\n\nWork directly alongside ENT physicians and physician assistants, providing comprehensive hearing and balance care to patients across the lifespan, from infants to older adults. This role offers the chance to practice beyond hearing aid dispensing and develop your skills in advanced diagnostics, vestibular care, cochlear implants, and implantable hearing technologies.\n\nResponsibilities include audiological evaluations, audiograms, tympanometry, acoustic reflex testing, otoacoustic emissions (OAE), and videonystagmography (VNG) and vestibular testing. You will evaluate hearing and balance disorders; provide hearing aid evaluations, fittings, programming, and follow-up; support cochlear implant evaluations and programming; and provide services related to bone-anchored hearing devices, including BAHA and Osia. You will collaborate on treatment plans and educate patients and families about hearing healthcare and treatment options.\n\nThe clinic has dedicated audiology space, a hearing booth, advanced diagnostic equipment, and access to ReSound, Widex, Phonak, Oticon, Cochlear, BAHA, Osia, and Natus Medical technology. Direct hospital employment includes employee benefits and an on-site childcare option. Clinic hours are Monday through Friday, 8:00 a.m.–5:00 p.m., with no weekends, holidays, or on-call responsibilities.\n\nCandidates need a Doctor of Audiology degree from an accredited program, a current Nebraska audiology license or eligibility to obtain one, strong clinical and communication skills, and a collaborative, patient-centered approach. CCC-A and experience in medical audiology, ENT, hearing aids, cochlear implants, bone-anchored devices, or vestibular testing are preferred but not required. Candidates interested in developing their implant expertise may also be considered.\n\nColumbus offers a welcoming community, schools, outdoor recreation, and access to Omaha and Lincoln. Apply through APT Recruiting to learn more; all inquiries are confidential.",
+  },
+  {
     title: "Virtual Nurse Practitioner",
     slug: "virtual-nurse-practitioner-remote",
     professionLabel: "Nurse Practitioner",
