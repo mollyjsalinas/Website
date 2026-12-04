@@ -5,6 +5,9 @@ import { Hero, SectionHeading, CtaBand, Breadcrumbs } from "@/components/Section
 import { SITE } from "@/lib/site";
 import { liveJobs, jobLocationLabel, jobProfessionLabel, jobSettingLabel } from "@/lib/jobs";
 import { longDate } from "@/lib/format";
+import { jobDisciplines } from "@/lib/job-filters";
+import { JobFilters } from "@/components/JobFilters";
+import states from "../../../data/licensure.json";
 
 export const metadata: Metadata = {
   title: "Open Healthcare Jobs",
@@ -50,23 +53,18 @@ export default function JobsIndexPage() {
               </div>
             </div>
           ) : (
-            <div className="max-w-3xl space-y-6">
-              {jobs.map((j) => (
-                <article key={j.slug} className="rounded-lg border border-mist bg-white p-6 shadow-sm">
-                  <p className="text-sm text-body">
-                    {jobProfessionLabel(j)} · {jobSettingLabel(j)} · posted {longDate(j.datePosted)}
-                  </p>
-                  <h2 className="mt-1 font-heading text-xl font-semibold text-navy-600">
-                    <Link href={`/jobs/${j.slug}/`} className="hover:text-teal-600">
-                      {j.title}
-                    </Link>
-                  </h2>
-                  <p className="mt-1 text-body">
-                    {jobLocationLabel(j)}
-                  </p>
-                </article>
-              ))}
-            </div>
+            <JobFilters states={states.map(({ abbr, state }) => ({ code: abbr, name: state })).sort((a, b) => a.name.localeCompare(b.name))} jobs={jobs.map((job) => ({
+              slug: job.slug,
+              title: job.title,
+              profession: jobProfessionLabel(job),
+              setting: jobSettingLabel(job),
+              date: longDate(job.datePosted),
+              location: jobLocationLabel(job),
+              state: job.state,
+              remote: !!job.remote,
+              nationwide: job.remote && job.remoteApplicantLocationRequirements?.["@type"] === "Country" || false,
+              disciplines: jobDisciplines(job),
+            }))} />
           )}
         </Container>
       </section>
