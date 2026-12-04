@@ -29,6 +29,19 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Concierge Primary Care Physician (Internal Medicine or Family Medicine)",
+    slug: "concierge-primary-care-physician-internal-family-medicine-north-shore-il",
+    professionLabel: "Primary Care Physician",
+    settingLabel: "Physician-led concierge primary care",
+    city: "Chicago's North Shore",
+    state: "IL",
+    employmentType: ["FULL_TIME"],
+    datePosted: "2026-12-04",
+    salary: { min: 275000, max: 315000, unit: "YEAR" },
+    description:
+      "APT Recruiting is seeking an Internal Medicine or Family Medicine physician for an independent, physician-led concierge primary care practice on Chicago's North Shore in Illinois. This full-time W-2 opportunity offers a $275,000–$315,000 annual base salary based on experience and the chance to build a longitudinal adult patient panel. Smaller panels and longer appointments allow time for meaningful relationships, preventive care, advanced diagnostics, and individualized follow-through.\n\nProvide adult primary care, including preventive screenings and management of acute, chronic, and complex conditions, musculoskeletal concerns, and acute injuries. Lead executive physicals and annual health assessments, interpret laboratory results and advanced diagnostic findings, and develop personalized care plans. See patients in person and virtually, coordinate referrals and follow-up, maintain timely documentation, and contribute to clinical protocols, case discussions, and community education.\n\nWork with physicians, nurses, dietitians, and physical therapists to integrate nutrition, exercise, prevention, and lifestyle medicine into care. Dedicated clinical and administrative support helps physicians build their patient panels and shape clinical workflows. Structured onboarding includes physician shadowing, training on assessment workflows, and a gradual patient panel ramp-up. The anticipated start is early 2027.\n\nThe schedule is primarily Monday through Friday in an outpatient setting. Physicians respond to urgent patient needs outside regular office hours and share coverage during planned absences. Occasional travel between clinic locations may be needed.\n\nBenefits include revenue-based bonus eligibility after the first three years; day-one medical, dental, and vision coverage with employer contributions and dependent coverage options; a 401(k) match of up to 3%; and employer-paid life, AD&D, and short- and long-term disability insurance. The position also offers paid time off, seven paid holidays, five CME days, reimbursement for preapproved continuing education, licensure and credential maintenance, and employer-paid professional liability insurance with tail coverage.\n\nCandidates need an MD or DO, completion of an accredited Internal Medicine or Family Medicine residency, board certification or eligibility, and an active unrestricted Illinois medical license and DEA registration or eligibility to obtain both before starting clinical practice. Strong clinical judgment and patient-centered communication are essential. Five or more years of post-residency experience is preferred, though exceptional earlier-career physicians may be considered. Experience in concierge or executive medicine, preventive or lifestyle medicine, advanced diagnostics, and longitudinal patient care is valued. Apply through APT Recruiting to learn more.",
+  },
+  {
     title: "Physical Therapist (PT/DPT) — Outpatient Orthopedics",
     slug: "physical-therapist-outpatient-orthopedic-surgery-medford-or",
     profession: "pt",
