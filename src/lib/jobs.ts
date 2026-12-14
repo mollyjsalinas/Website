@@ -29,6 +29,18 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Physical Therapist / Physical Therapist Assistant — Outpatient Orthopedics & Aquatic Rehabilitation",
+    slug: "physical-therapist-pta-outpatient-aquatic-rehabilitation-sugar-land-tx",
+    professionLabel: "Physical Therapist / Physical Therapist Assistant",
+    setting: "outpatient-rehab",
+    city: "Sugar Land",
+    state: "TX",
+    employmentType: ["FULL_TIME"],
+    datePosted: "2026-12-14",
+    description:
+      "APT Recruiting is representing an established outpatient rehabilitation practice in Sugar Land, Texas that is seeking a Physical Therapist and also hiring a Physical Therapist Assistant. This full-time W-2 opportunity offers new graduates and early-career clinicians a supportive setting to develop their skills in orthopedic and aquatic rehabilitation.\n\nThe practice treats a diverse range of patients across outpatient orthopedics, sports and postoperative rehabilitation, vestibular rehabilitation, pelvic floor and women's health, neurological rehabilitation, Parkinson's disease, and amputee rehabilitation. Clinicians may also gain exposure to dry needling and blood flow restriction therapy. The facility has two indoor aquatic therapy pools. Patient appointments are 60 minutes.\n\nPhysical Therapists evaluate patients, develop individualized evidence-based treatment plans, provide land-based and aquatic rehabilitation as appropriate, educate patients on treatment goals and home exercises, document care, and collaborate with fellow clinicians. The practice offers an individualized, paid mentorship period with hands-on guidance, a gradual increase in caseload and independence, and opportunities for specialty training and certifications.\n\nThe Physical Therapist compensation is $72,000–$80,000 or more annually, with productivity-based earning potential. During mentorship, the PT receives a salary; after transitioning to independent practice, compensation includes a base salary plus per-visit commission. Typical expectations are approximately 38–42 patient visits per week. The schedule is four 10-hour shifts per week. Benefits include medical, dental and vision insurance, a 401(k) with an employer match of up to 5%, two weeks of paid time off, and $1,200 for continuing education every two years. Ask about compensation and role-specific details for the PTA opening.\n\nPhysical Therapist candidates need a Doctor of Physical Therapy degree from an accredited program and an active Texas PT license or eligibility for licensure. New graduates and early-career PTs are encouraged to apply. The practice is also hiring a PTA. Strong communication, a willingness to learn, and a commitment to quality patient care are valued.",
+  },
+  {
     title: "Physical Therapist — Outpatient Orthopedics & Balance Therapy",
     slug: "physical-therapist-outpatient-orthopedics-balance-morrisville-pa",
     profession: "pt",
