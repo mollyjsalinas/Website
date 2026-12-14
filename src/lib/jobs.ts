@@ -29,6 +29,19 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Physical Therapist — Outpatient Orthopedics & Balance Therapy",
+    slug: "physical-therapist-outpatient-orthopedics-balance-morrisville-pa",
+    profession: "pt",
+    setting: "outpatient-rehab",
+    city: "Morrisville",
+    state: "PA",
+    employmentType: ["FULL_TIME"],
+    datePosted: "2026-12-14",
+    salary: { min: 90000, max: 105000, unit: "YEAR" },
+    description:
+      "APT Recruiting is representing a newly established outpatient rehabilitation clinic in Morrisville, Pennsylvania that is seeking a full-time Physical Therapist. As the clinic's first PT, you will have the opportunity to help shape the clinical environment, establish treatment workflows, and grow alongside the practice. This W-2 role is a strong fit for a clinician who values independence and clinical autonomy.\n\nYou will evaluate and treat patients with orthopedic and musculoskeletal conditions, postoperative rehabilitation needs, balance and gait disorders, vestibular and neurological conditions, and fall-prevention needs. Care is primarily one-on-one. Responsibilities include developing individualized treatment plans, providing evidence-based therapy, educating patients and caregivers on home exercise and injury prevention, and maintaining timely documentation. You will also help establish clinical procedures, select equipment, and collaborate with ownership and future team members.\n\nThe first one to two months are expected to include clinic setup, insurance credentialing, equipment selection, and initial patient consultations as the caseload develops. You will receive salaried compensation during this period. The practice plans to add a Physical Therapist Assistant and administrative support as patient volume increases.\n\nAnnual salary is $90,000–$105,000, with a potential sign-on bonus of up to $5,000. The schedule is Monday–Friday, approximately 8:00 a.m.–5:00 p.m., with flexible start and end times. Two weeks of annual PTO are anticipated. Health, dental, and vision coverage with employer contributions may be available; details are pending. Clinical training and ongoing support are provided.\n\nCandidates need a degree in Physical Therapy from an accredited program, an active Pennsylvania PT license, and approximately 6–12 months or more of clinical experience. Outpatient orthopedic or balance therapy experience is preferred; vestibular rehabilitation experience is a plus, and pelvic health experience is welcome but not required. Strong communication, organization, interpersonal skills, and the ability to work independently are important.",
+  },
+  {
     title: "Concierge Primary Care Physician (Internal Medicine or Family Medicine)",
     slug: "concierge-primary-care-physician-internal-family-medicine-north-shore-il",
     professionLabel: "Primary Care Physician",
