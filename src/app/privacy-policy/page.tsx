@@ -65,7 +65,7 @@ export default function PrivacyPolicyPage() {
             <a href={`mailto:${SITE.email}`} className="font-semibold text-teal-600 hover:text-teal-700">
               {SITE.email}
             </a>
-            , {SITE.phone}.
+            .
           </p>
         </div>
       </Container>

@@ -98,7 +98,6 @@ const organizationSchema = {
   url: `${SITE.url}/`,
   logo: `${SITE.url}/brand/apt-logo-original.png`,
   email: SITE.email,
-  telephone: SITE.telephone,
   address: {
     "@type": "PostalAddress",
     addressLocality: SITE.mailingAddress.city,
@@ -107,7 +106,6 @@ const organizationSchema = {
   },
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: SITE.telephone,
     email: SITE.email,
     contactType: "customer service",
     areaServed: "US",

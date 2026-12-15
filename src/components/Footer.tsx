@@ -36,11 +36,6 @@ export function Footer() {
                 {SITE.email}
               </a>
             </p>
-            <p className="mt-1 text-sm">
-              <a href={SITE.phoneHref} className="hover:text-teal-200">
-                {SITE.phone}
-              </a>
-            </p>
           </div>
 
           <nav aria-label="Professions">

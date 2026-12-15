@@ -40,14 +40,6 @@ export default function HireContactPage() {
                   </a>
                 </dd>
               </div>
-              <div>
-                <dt className="text-sm font-semibold tracking-wide text-body uppercase">Phone</dt>
-                <dd>
-                  <a href={SITE.phoneHref} className="font-semibold text-teal-600 hover:text-teal-700">
-                    {SITE.phone}
-                  </a>
-                </dd>
-              </div>
             </dl>
             <h2 className="mt-10 font-heading text-xl font-semibold text-navy-600">How we work</h2>
             <dl className="mt-4 space-y-3 text-sm text-body">

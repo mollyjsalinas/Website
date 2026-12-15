@@ -33,14 +33,6 @@ export default function ContactPage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-sm font-semibold tracking-wide text-body uppercase">Phone</dt>
-                <dd>
-                  <a href={SITE.phoneHref} className="font-semibold text-teal-600 hover:text-teal-700">
-                    {SITE.phone}
-                  </a>
-                </dd>
-              </div>
-              <div>
                 <dt className="text-sm font-semibold tracking-wide text-body uppercase">Based in</dt>
                 <dd>
                   {MOLLY.basedIn}, placing therapists nationwide
