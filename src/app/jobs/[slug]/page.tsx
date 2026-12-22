@@ -51,7 +51,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
   const j = jobBySlug(slug);
   if (!j) notFound();
 
-  const location = j.remote ? `Remote · ${j.state}` : `${j.city}, ${j.state}`;
+  const location = jobLocationLabel(j);
   const url = `${SITE.url}/jobs/${j.slug}/`;
   const paragraphs = j.description.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
   const profession = jobProfessionLabel(j);
