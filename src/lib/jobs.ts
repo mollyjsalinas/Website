@@ -29,6 +29,19 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Outpatient Physical Therapist — Multidisciplinary Sports Medicine",
+    slug: "outpatient-physical-therapist-sports-medicine-woodbridge-va",
+    profession: "pt",
+    setting: "outpatient-rehab",
+    city: "Woodbridge",
+    state: "VA",
+    employmentType: ["FULL_TIME", "PART_TIME"],
+    datePosted: "2026-12-29",
+    salary: { min: 80000, max: 130000, unit: "YEAR" },
+    description:
+      "APT Recruiting is representing an established multidisciplinary outpatient practice seeking a Physical Therapist for its new Woodbridge, Virginia location, anticipated to open in early January 2027. The initial hire will help establish the PT department alongside sports medicine and podiatry providers, with support from an established PT team at another location. As the department grows, future leadership opportunities may become available. Full-time is preferred; part-time may be considered.\n\nYou will evaluate and treat patients referred by sports medicine and podiatry providers, develop individualized plans of care, provide evidence-based treatment and patient education, and coordinate care with the interdisciplinary team. Evaluations and treatment sessions are scheduled in 40-minute slots. As patient volume grows, the clinic expects to introduce overlapping appointments; this is not an exclusively one-on-one model. The caseload will ramp up after opening. General productivity expectations are 80–100 completed visits per week, with 80 required regardless of bonus participation. Front-desk staff manage scheduling, and a rehabilitation technician is planned as volume grows. Documentation is completed in eClinicalWorks within three business days of each visit; there is no designated administrative day in the PT schedule.\n\nBase salary is $80,000–$130,000 annually, based on experience, plus quarterly productivity bonuses: $2,500 at an average of 80 completed visits per week, $3,750 at 90, and $5,000 at 100. Total annual compensation may reach $150,000 at the highest base salary and bonus tier; bonuses are performance-based and not guaranteed. Benefits include 100% employer-paid health, dental, and vision premiums for the employee, with dependents available at the employee's expense; a SIMPLE IRA with up to a 3% employer match; a $3,000 annual continuing education allowance covering eligible courses and travel; and employer-paid malpractice insurance, license renewals, and credentialing fees. Three weeks of front-loaded PTO has historically been offered; final PTO is confirmed at hiring.\n\nFull-time schedules may include four 10-hour shifts or five days per week. The five-day schedule includes three 8 a.m.–5 p.m. shifts and two 10 a.m.–7 p.m. shifts. Exact days and hours are open to discussion, and part-time arrangements may be considered. The team holds biweekly PT meetings and quarterly team-building activities.\n\nCandidates need an active Virginia PT license or eligibility to obtain one before starting, an interest in outpatient orthopedics and musculoskeletal rehabilitation, and comfort practicing independently and managing a higher-volume outpatient caseload. New graduates and experienced PTs are welcome; new graduates should be comfortable beginning as the sole on-site PT with off-site team support. Strong communication, clinical reasoning, and organizational skills are important.",
+  },
+  {
     title: "Remote Physical Therapist (PT) — Virtual Orthopedics",
     slug: "remote-physical-therapist-virtual-orthopedics-nationwide",
     profession: "pt",
