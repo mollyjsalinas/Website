@@ -152,7 +152,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
             : {
                 jobLocation: {
                   "@type": "Place",
-                  address: { "@type": "PostalAddress", addressLocality: j.city, addressRegion: j.state, addressCountry: "US" },
+                  address: { "@type": "PostalAddress", addressLocality: j.city, addressRegion: j.state, addressCountry: j.state === "VI" ? "VI" : "US" },
                 },
               }),
           ...(j.salary

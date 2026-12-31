@@ -23,7 +23,7 @@ export function JobFilters({ jobs, states }: { jobs: FilterableJob[]; states: { 
   const availableDisciplines = DISCIPLINES.filter(([key]) => jobs.some((job) => job.disciplines.includes(key)));
   const filtered = jobs.filter((job) =>
     (!discipline || job.disciplines.includes(discipline)) &&
-    (!location || (location === "remote" ? job.remote : job.state === location || job.nationwide))
+    (!location || (location === "remote" ? job.remote : job.state === location || (job.nationwide && location !== "VI")))
   );
 
   return (
@@ -38,7 +38,7 @@ export function JobFilters({ jobs, states }: { jobs: FilterableJob[]; states: { 
             </select>
           </div>
           <div>
-            <label htmlFor="job-location" className="mb-2 block text-sm font-semibold text-navy-600">State or remote</label>
+            <label htmlFor="job-location" className="mb-2 block text-sm font-semibold text-navy-600">Location or remote</label>
             <select id="job-location" value={location} onChange={(event) => setLocation(event.target.value)} className="w-full rounded-md border border-mist bg-white px-3 py-3 text-navy-600">
               <option value="">All locations</option>
               {jobs.some((job) => job.remote) && <option value="remote">Remote</option>}

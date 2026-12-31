@@ -53,7 +53,7 @@ export default function JobsIndexPage() {
               </div>
             </div>
           ) : (
-            <JobFilters states={states.map(({ abbr, state }) => ({ code: abbr, name: state })).sort((a, b) => a.name.localeCompare(b.name))} jobs={jobs.map((job) => ({
+            <JobFilters states={[...states.map(({ abbr, state }) => ({ code: abbr, name: state })), ...(jobs.some((job) => job.state === "VI") ? [{ code: "VI", name: "U.S. Virgin Islands" }] : [])].sort((a, b) => a.name.localeCompare(b.name))} jobs={jobs.map((job) => ({
               slug: job.slug,
               title: job.title,
               profession: jobProfessionLabel(job),

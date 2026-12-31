@@ -29,6 +29,18 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
+    title: "Physical Therapist (PT/DPT) — Outpatient Orthopedics",
+    slug: "physical-therapist-outpatient-orthopedics-st-thomas-us-virgin-islands",
+    profession: "pt",
+    setting: "outpatient-rehab",
+    city: "St. Thomas",
+    state: "VI",
+    employmentType: ["FULL_TIME"],
+    datePosted: "2026-12-30",
+    salary: { min: 80000, max: 105000, unit: "YEAR" },
+    description: `APT Recruiting is representing an established, privately owned outpatient physical therapy practice seeking a second Physical Therapist in St. Thomas, U.S. Virgin Islands. This permanent, full-time direct-hire opportunity offers the chance to make a difference in the local community while enjoying island life. One- or two-year employment contracts are available to support relocation and an initial commitment, with the practice hoping the therapist will stay beyond that period.\n\nThe practice primarily serves older adults with orthopedic and musculoskeletal conditions, along with a smaller population of younger adults. Patients include people with cervical and lumbar pain, postoperative shoulder, knee and hip rehabilitation needs, balance and mobility limitations, and sports injuries. Approximately 20% of the caseload consists of postoperative referrals from a local orthopedic surgeon. The clinic has three private treatment rooms and a rehabilitation gym with strengthening equipment, parallel bars, stairs, a treadmill and stationary bicycles.\n\nYou will evaluate patients, develop individualized, evidence-based plans of care, provide treatment to improve mobility and function, monitor progress, and educate patients and caregivers about rehabilitation, injury prevention and home exercises. You will collaborate with referring providers and maintain timely clinical documentation. The schedule is Monday–Friday, 8:00 a.m.–5:00 p.m., with weekends free.\n\nAnnual salary is $80,000–$105,000, based on experience. Benefits include UnitedHealthcare health, dental and vision insurance, with the employer covering 50% of employee premiums and dependent coverage available at the employee's expense; employer-paid life and accidental death and dismemberment insurance; air ambulance coverage; and employer-paid professional malpractice insurance and insurance credentialing. During the first two years, PTO includes 10 vacation days and five sick days annually, with increased PTO thereafter.\n\nRelocation assistance includes up to $2,000 in moving expense reimbursement, with a possible advance subject to approval. The practice can connect the therapist with a local real estate broker to identify rentals before arrival, and short-term hotel accommodations are typically arranged for the first few days. Professional development support includes up to $1,000 annually for eligible continuing education courses and travel, MedBridge subscription support, potential assistance with relevant specialty certifications, and reimbursement of initial U.S. Virgin Islands PT licensure fees.\n\nCandidates need a Physical Therapy degree from an accredited program and an active U.S. Virgin Islands PT license, or willingness and eligibility to obtain one before beginning clinical practice. Outpatient orthopedic or geriatric rehabilitation experience is preferred. Strong clinical reasoning and communication, the ability to manage a caseload independently while collaborating with other clinicians, and interest in relocating to St. Thomas are important.`,
+  },
+  {
     title: "Outpatient Physical Therapist — Multidisciplinary Sports Medicine",
     slug: "outpatient-physical-therapist-sports-medicine-woodbridge-va",
     profession: "pt",
